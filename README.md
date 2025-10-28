@@ -1,58 +1,130 @@
-# Jacky
+<div align="center">
 
-An intelligent AI assistant that processes user queries through a structured thinking methodology, equipped with tool capabilities for weather information and system command execution.
+# JACKY
 
-## Features
+*Empowering Intelligent Interactions for a Smarter Future*
+
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
+
+*Built with the tools and technologies*
+
+[![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white)](https://pnpm.io/)
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![AI](https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge)](https://github.com/jeffinsamgeorge7/Jacky)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-brightgreen?style=for-the-badge)](https://www.ecma-international.org/ecma-262/)
+[![OpenAI](https://img.shields.io/badge/GPT--4.1-mini-purple?style=for-the-badge)](https://openai.com/)
+[![Tools](https://img.shields.io/badge/Tools-Integrated-red?style=for-the-badge)](https://github.com/jeffinsamgeorge7/Jacky)
+
+</div>
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+  - [Usage](#usage)
+- [Testing](#testing)
+
+## Overview
+
+Jacky is a developer tool designed to facilitate the integration of AI-powered functionalities into your projects with ease. It combines environment management, secure dependency handling, and seamless OpenAI API access to enable intelligent automation and interactive features.
+
+### Why Jacky?
+
+This project aims to simplify building AI-driven applications by providing a robust foundation for real-time, multi-step conversations and tool integrations. The core features include:
+
+🏗️ **Modular Architecture**: Supports structured tool calls, reasoning, and multi-turn interactions for complex workflows.
+
+🤖 **OpenAI API Integration**: Enables dynamic, AI-powered responses and automation within your app.
+
+🔒 **Secure Dependency Management**: Ensures compatibility and safe environment configuration across Node.js setups.
+
+🔧 **Environment Configuration**: Facilitates seamless setup and integration with environment-specific settings.
+
+🧠 **Intelligent Automation**: Powers interactive assistants capable of fetching data, executing commands, and reasoning through user queries.
+
+## Getting Started
+
+### Prerequisites
+
+This project requires the following dependencies:
+
+- **Programming Language**: JavaScript
+- **Package Manager**: Npm
+
+### Installation
+
+Build Jacky from the source and install dependencies:
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/jeffinsamgeorge7/Jacky.git
+```
+
+2. **Navigate to the project directory:**
+
+```bash
+cd Jacky
+```
+
+3. **Install the dependencies:**
+
+Using **npm**:
+
+```bash
+npm install
+```
+
+### Usage
+
+Run the project with:
+
+Using **npm**:
+
+```bash
+npm start
+```
+
+## Testing
+
+Jacky uses the **test** framework test framework. Run the test suite with:
+
+Using **npm**:
+
+```bash
+npm test
+```
+
+## Features & Architecture
+
+### Core Capabilities
 
 - **Structured Reasoning**: Implements START → THINK → ACTION → OBSERVE → OUTPUT workflow
 - **Tool Integration**: Built-in tools for weather queries and system command execution
 - **OpenAI Integration**: Powered by GPT-4.1-mini with JSON response formatting
 - **Interactive Processing**: Step-by-step query resolution with transparent thinking process
 
-## Available Tools
+### Available Tools
 
 - `getWeatherInfo(city)`: Retrieves weather information for specified cities
 - `executeCommand(command)`: Executes system commands and returns output
 
-## Prerequisites
+### Environment Setup
 
-- Node.js (version 14 or higher)
-- pnpm package manager
-- OpenAI API key
-
-## Installation
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/jeffinsamgeorge7/Jacky.git
-cd Jacky
-```
-
-2. Install dependencies:
-
-```bash
-pnpm install
-```
-
-3. Create a `.env` file in the root directory:
+Create a `.env` file in the root directory:
 
 ```env
 OPENAI_KEY=your_openai_api_key_here
 ```
 
-## Usage
-
 ### Development Mode
 
 ```bash
 pnpm run dev
-```
-
-### Standard Execution
-
-```bash
-node index.js
 ```
 
 ## How It Works
