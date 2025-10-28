@@ -2,13 +2,13 @@
 
 # JACKY
 
-*Empowering Intelligent Interactions for a Smarter Future*
+_Empowering Intelligent Interactions for a Smarter Future_
 
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
 
-*Built with the tools and technologies*
+_Built with the tools and technologies_
 
 [![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white)](https://pnpm.io/)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -53,7 +53,8 @@ This project aims to simplify building AI-driven applications by providing a rob
 This project requires the following dependencies:
 
 - **Programming Language**: JavaScript
-- **Package Manager**: Npm
+- **Package Manager**: pnpm
+- **OpenAI API Key**: Required for AI functionality
 
 ### Installation
 
@@ -73,30 +74,38 @@ cd Jacky
 
 3. **Install the dependencies:**
 
-Using **npm**:
+Using **pnpm**:
 
 ```bash
-npm install
+pnpm install
+```
+
+4. **Create environment file:**
+
+Create a `.env` file in the root directory:
+
+```env
+OPENAI_API_KEY=your_openai_api_key_here
 ```
 
 ### Usage
 
 Run the project with:
 
-Using **npm**:
+Using **pnpm**:
 
 ```bash
-npm start
+pnpm dev
 ```
 
 ## Testing
 
-Jacky uses the **test** framework test framework. Run the test suite with:
+Jacky uses the **test** framework. Run the test suite with:
 
-Using **npm**:
+Using **pnpm**:
 
 ```bash
-npm test
+pnpm test
 ```
 
 ## Features & Architecture
@@ -115,10 +124,10 @@ npm test
 
 ### Environment Setup
 
-Create a `.env` file in the root directory:
+The environment file should already be created during installation. If needed, ensure your `.env` file contains:
 
 ```env
-OPENAI_KEY=your_openai_api_key_here
+OPENAI_API_KEY=your_openai_api_key_here
 ```
 
 ### Development Mode
@@ -178,4 +187,4 @@ GitHub: [@jeffinsamgeorge7](https://github.com/jeffinsamgeorge7)
 
 ## Security Note
 
-Ensure your OpenAI API key is kept secure and never committed to version control. The `executeCommand` tool can run system commands, so use with caution in production environments.
+Ensure your `OPENAI_API_KEY` is kept secure and never committed to version control. The `executeCommand` tool can run system commands, so use with caution in production environments.
