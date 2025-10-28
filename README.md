@@ -98,15 +98,7 @@ Using **pnpm**:
 pnpm dev
 ```
 
-## Testing
 
-Jacky uses the **test** framework. Run the test suite with:
-
-Using **pnpm**:
-
-```bash
-pnpm test
-```
 
 ## Features & Architecture
 
@@ -130,11 +122,7 @@ The environment file should already be created during installation. If needed, e
 OPENAI_API_KEY=your_openai_api_key_here
 ```
 
-### Development Mode
 
-```bash
-pnpm run dev
-```
 
 ## How It Works
 
